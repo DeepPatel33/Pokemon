@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Pokemon Encyclopedia",
+    "slug": "pokemon-encyclopedia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "pokemonencyclopedia",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
